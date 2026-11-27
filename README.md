@@ -9,10 +9,6 @@
 
 A Home Assistant dashboard card that shows selectable values from your **Energy dashboard** (consumption, grid import, grid export, solar, battery, self-sufficiency, low-carbon share, gas, water) and follows the **`energy-date-selection`** of the dashboard view.
 
-## Screenshot
-
-<img width="1289" height="170" alt="image" src="https://github.com/user-attachments/assets/eb6b04a5-79ab-4ab3-884b-75a5e5e4b7fb" />
-
 ## Features
 
 - Values: consumption, grid import, grid export, solar, battery charge, battery discharge, self-sufficiency, low-carbon share, gas, water
